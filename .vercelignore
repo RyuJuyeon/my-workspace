@@ -1,0 +1,13 @@
+# 배포에서 빼는 것 — 맨 앞 / 로 루트만 지정해서 lib/data 같은 코드 폴더는 빠지지 않게 합니다.
+/data
+/data-dev
+/결과물
+/두뇌볼트
+/logs
+/scripts/windows
+/docs
+/tests
+*.log
+run-log.txt
+*.bat
+.env.local

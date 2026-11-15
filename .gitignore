@@ -1,0 +1,19 @@
+# 비밀값 — 절대 저장소에 올리지 않음 (CLAUDE.md 절대 규칙 3)
+.env
+.env.*
+!.env.example
+
+# 내 PC에만 있는 자료
+data/
+data-dev/
+*.log
+
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+run-log.txt
+logs/
+결과물/
+두뇌볼트/
+.vercel

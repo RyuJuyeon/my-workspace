@@ -1,0 +1,20 @@
+.page { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap); min-width: 0; }
+.head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: flex-start; }
+.title { margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.03em; }
+.head p { margin: 4px 0 0; }
+.nav { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.toggle { display: flex; gap: 4px; align-items: center; font-size: 13px; margin-left: 4px; }
+.today { border-color: var(--yellow); box-shadow: inset 4px 0 0 var(--yellow), var(--shadow); }
+.todayGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.week { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.day { border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 10px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.isToday { border-color: var(--yellow); background: var(--yellow-soft); }
+.dayHead { font-weight: 700; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.meal { background: var(--surface-2); border-radius: var(--radius-sm); padding: 8px 10px; }
+.meal ul { margin: 6px 0 0; padding-left: 0; list-style: none; display: grid; gap: 2px; font-size: 14px; }
+.big { background: var(--surface); border: 1px solid var(--line); padding: 14px 16px; }
+.big ul { font-size: 16px; gap: 4px; }
+.mealHead { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.allergy { margin-left: 4px; font-size: 11px; color: var(--warn); vertical-align: super; }
+.legend { display: flex; gap: 6px; flex-wrap: wrap; }
+@media (max-width: 900px) { .week { grid-template-columns: minmax(0, 1fr); } }

@@ -1,0 +1,19 @@
+.page { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap); min-width: 0; }
+.list { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.row {
+  width: 100%; text-align: left; background: none; border: 1px solid transparent; border-radius: var(--radius-sm);
+  padding: 8px 10px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap;
+}
+.row:hover { background: var(--surface-2); }
+.on { border-color: var(--line); background: var(--surface-2); box-shadow: inset 3px 0 0 var(--accent); }
+.steps { margin: 12px 0; padding-left: 20px; display: grid; gap: 6px; }
+.steps summary { cursor: pointer; }
+.s_done::marker { color: var(--ok); }
+.s_running { color: var(--accent); }
+.s_error { color: var(--warn); }
+.pre { white-space: pre-wrap; font-family: inherit; font-size: 13.5px; background: var(--surface-2); padding: 10px 12px; border-radius: var(--radius-sm); margin: 6px 0 0; overflow-wrap: anywhere; }
+.files { background: var(--surface-2); border-radius: var(--radius-sm); padding: 10px 12px; display: grid; gap: 4px; }
+.files code { font-size: 12.5px; overflow-wrap: anywhere; }
+.files ul { margin: 0; padding-left: 18px; }
+.decide { display: grid; gap: 8px; margin-top: 12px; }
+.btns { display: flex; gap: 8px; flex-wrap: wrap; }

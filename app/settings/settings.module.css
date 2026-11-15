@@ -1,0 +1,48 @@
+.page { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap); min-width: 0; }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--gap); margin-top: 8px; }
+.big { font-size: 20px; font-weight: 700; margin: 0 0 4px; }
+.plain { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 8px; }
+.plain li { display: flex; justify-content: space-between; gap: 8px; align-items: center; font-size: 14px; min-width: 0; }
+.budgetRow { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
+.budgetForm { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.budgetForm input { width: 90px; }
+.meter { position: relative; height: 10px; border-radius: 99px; background: var(--surface-2); border: 1px solid var(--line); margin: 12px 0; overflow: hidden; }
+.meter div { height: 100%; }
+.meter i { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--gradeB); }
+.h3 { font-size: 13.5px; margin: 8px 0; color: var(--ink-2); }
+.bars { display: flex; gap: 4px; align-items: flex-end; height: 110px; overflow-x: auto; }
+.barCol { display: grid; grid-template-rows: 1fr auto; height: 100%; min-width: 16px; flex: 1; max-width: 28px; }
+.barCol div { align-self: end; background: var(--accent); border-radius: 4px 4px 0 0; min-height: 2px; }
+.barCol span { font-size: 10.5px; color: var(--ink-3); text-align: center; }
+.share { flex: 1; height: 6px; background: var(--surface-2); border-radius: 99px; overflow: hidden; min-width: 40px; }
+.share i { display: block; height: 100%; background: var(--accent); }
+.result { margin-top: 10px; background: var(--surface-2); border-radius: var(--radius-sm); padding: 10px 12px; }
+.result pre { margin: 0 0 6px; white-space: pre-wrap; font-family: inherit; }
+.tableWrap { overflow-x: auto; max-width: 100%; }
+.table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.table th, .table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.table th { color: var(--ink-3); font-weight: 600; }
+@media (max-width: 720px) { .two { grid-template-columns: minmax(0, 1fr); } }
+.integ { border: 1px solid var(--line); border-left-width: 4px; border-radius: var(--radius-sm); padding: 12px; display: grid; gap: 8px; }
+.integOk { border-left-color: var(--ok); }
+.integRed { border-left-color: var(--gradeC); }
+.integHead { display: flex; gap: 8px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.actionsRow { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.segment { display: inline-flex; gap: 2px; padding: 3px; background: var(--line-2); border-radius: 11px; margin-bottom: 14px; flex-wrap: wrap; }
+.segment button { border: none; background: transparent; padding: 6px 14px; border-radius: 8px; font-size: 13.5px; color: var(--ink-2); }
+.segment button.segOn { background: var(--surface); color: var(--ink); font-weight: 700; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08); }
+.editorList { display: grid; gap: 8px; }
+.editorList > p { margin: 0 0 4px; }
+.areaRow { display: grid; grid-template-columns: 38px minmax(0, 1fr) minmax(0, 2fr) auto; gap: 8px; align-items: center; }
+.blockRow { display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto auto; gap: 8px; align-items: center; }
+.siteRow { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 2fr) minmax(0, 0.8fr) minmax(0, 1fr) auto; gap: 8px; align-items: center; }
+.color { width: 38px; height: 36px; padding: 2px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); cursor: pointer; }
+.editorFoot { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
+.grow { flex: 1; }
+@media (max-width: 720px) {
+  .areaRow { grid-template-columns: 38px minmax(0, 1fr) auto; }
+  .areaRow > input:nth-of-type(3) { grid-column: 1 / -1; }
+  .siteRow { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding-bottom: 8px; border-bottom: 1px solid var(--line-2); }
+  .siteRow > input:nth-of-type(2) { grid-column: 1 / -1; order: 2; }
+}

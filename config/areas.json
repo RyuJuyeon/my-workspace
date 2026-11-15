@@ -1,0 +1,11 @@
+{
+  "_설명": "내 일의 영역(가이드 2.4 ①). 교사용 예시입니다. 이름·색·설명을 내 상황에 맞게 고치세요. code는 영문 소문자로 한 번 정하면 바꾸지 않습니다.",
+  "areas": [
+    { "code": "class",    "name": "수업",       "color": "#2f6fdb", "description": "수업 준비·평가·수행평가·생기부 교과 세특" },
+    { "code": "homeroom", "name": "담임",       "color": "#e0792b", "description": "학급 운영·상담·학부모 연락·출결" },
+    { "code": "duty",     "name": "업무분장",   "color": "#7a52c7", "description": "부서 업무·공문·기안·회의" },
+    { "code": "growth",   "name": "연수·연구",  "color": "#1f9d74", "description": "연수·수업 연구·자격·독서 모임" },
+    { "code": "external", "name": "대외활동",   "color": "#c9407a", "description": "외부 강의·연구회·교과 모임" },
+    { "code": "personal", "name": "개인",       "color": "#6b7785", "description": "건강·가족·개인 일정" }
+  ]
+}

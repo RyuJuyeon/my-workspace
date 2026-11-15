@@ -1,0 +1,144 @@
+{
+  "_설명": "대시보드 모음(9단계). 자주 여는 사이트를 유형별로 모읍니다. embed=true 는 화면 안에 끼워 보기(대부분의 기관 사이트는 막혀 있어 새 창으로 엽니다). 충북교육청 업무 시스템(업무포털·나이스·K-에듀파인)은 학교 안 업무망에서 바로, 집에서는 원격업무지원(eVPN)을 먼저 켜야 열립니다.",
+  "types": [
+    "학교",
+    "충북교육청",
+    "수업",
+    "연수",
+    "구글"
+  ],
+  "items": [
+    {
+      "name": "제천여자고등학교 홈페이지",
+      "url": "https://school.cbe.go.kr/jcgirl-h/",
+      "type": "학교",
+      "tags": [
+        "학교",
+        "공지",
+        "가정통신문"
+      ],
+      "embed": false
+    },
+    {
+      "name": "제천여자고등학교 리로스쿨",
+      "url": "https://jcgirlh.riroschool.kr/",
+      "type": "학교",
+      "tags": [
+        "학교",
+        "공지",
+        "리로스쿨"
+      ],
+      "embed": false,
+      "note": "해외 IP·VPN 접속은 리로스쿨이 막습니다"
+    },
+    {
+      "name": "충북교육청 업무포털",
+      "url": "https://cbe.eduptl.kr",
+      "type": "충북교육청",
+      "tags": [
+        "공문",
+        "업무포털"
+      ],
+      "embed": false
+    },
+    {
+      "name": "K-에듀파인(충북)",
+      "url": "https://klef.cbe.go.kr",
+      "type": "충북교육청",
+      "tags": [
+        "K-에듀파인",
+        "결재"
+      ],
+      "embed": false,
+      "note": "결재는 C등급 — 앱에서 실행하지 않고 여기서 직접"
+    },
+    {
+      "name": "4세대 나이스(충북)",
+      "url": "https://cbe.neis.go.kr",
+      "type": "충북교육청",
+      "tags": [
+        "나이스",
+        "학적",
+        "성적",
+        "출결"
+      ],
+      "embed": false
+    },
+    {
+      "name": "원격업무지원(eVPN)",
+      "url": "https://evpn.cbe.go.kr",
+      "type": "충북교육청",
+      "tags": [
+        "원격",
+        "집에서 업무"
+      ],
+      "embed": false,
+      "note": "학교 밖에서 업무포털·나이스·에듀파인을 쓸 때 먼저 접속"
+    },
+    {
+      "name": "충청북도교육청",
+      "url": "https://www.cbe.go.kr",
+      "type": "충북교육청",
+      "tags": [
+        "교육청",
+        "공지",
+        "연수"
+      ],
+      "embed": false
+    },
+    {
+      "name": "에듀넷·티-클리어",
+      "url": "https://www.edunet.net",
+      "type": "수업",
+      "tags": [
+        "수업 자료"
+      ],
+      "embed": false
+    },
+    {
+      "name": "EBS",
+      "url": "https://www.ebs.co.kr",
+      "type": "수업",
+      "tags": [
+        "영상"
+      ],
+      "embed": false
+    },
+    {
+      "name": "중앙교육연수원",
+      "url": "https://www.neti.go.kr",
+      "type": "연수",
+      "tags": [
+        "원격연수"
+      ],
+      "embed": false
+    },
+    {
+      "name": "Google 클래스룸",
+      "url": "https://classroom.google.com",
+      "type": "구글",
+      "tags": [
+        "과제"
+      ],
+      "embed": false
+    },
+    {
+      "name": "Google 캘린더",
+      "url": "https://calendar.google.com",
+      "type": "구글",
+      "tags": [
+        "일정"
+      ],
+      "embed": false
+    },
+    {
+      "name": "Gmail",
+      "url": "https://mail.google.com",
+      "type": "구글",
+      "tags": [
+        "메일"
+      ],
+      "embed": false
+    }
+  ]
+}

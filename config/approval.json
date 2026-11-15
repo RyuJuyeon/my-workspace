@@ -1,0 +1,16 @@
+{
+  "_설명": "승인 등급 기준(가이드 2.4 ③, 1.6). A는 일괄 승인, B는 하나씩 검토, C는 알림만 받고 원래 시스템에서 직접 처리. 처음에는 A를 최소로 둡니다. 3개월간 사고가 없을 때 하나씩 넓히세요.",
+  "grades": {
+    "A": { "name": "정형", "bulk": true,  "examples": ["예시 데이터 휴지통 이동", "정해진 양식의 일정 확정"] },
+    "B": { "name": "검토형", "bulk": false, "examples": ["답장 초안 발송", "일정 변경 제안"] },
+    "C": { "name": "판단형", "bulk": false, "examples": ["NEIS·K-에듀파인 결재", "학생 생활지도·징계 판단", "예산 집행"] }
+  },
+  "defaults": {
+    "send_email": "B",
+    "save_draft": "B",
+    "confirm_event": "B",
+    "move_to_trash": "A"
+  },
+  "sendCancelSeconds": 30,
+  "approvalValidHours": 24
+}

@@ -1,0 +1,117 @@
+{
+  "_설명": "들어온 메일·일정의 영역 분류 규칙(6단계). 위에서부터: 보낸 이 정확 일치 → 도메인 → 제목 낱말 → 기본값. 규칙으로 안 정해지면 AI(FAST)에게 묻고, AI 키가 없으면 기본값. 틀린 분류를 발견하면 여기에 한 줄씩 추가하세요.",
+  "senders": {
+    "_예시@school.example": "duty"
+  },
+  "domains": {
+    "cbe.go.kr": "duty",
+    "riroschool.kr": "homeroom",
+    "neti.go.kr": "growth"
+  },
+  "subjectKeywords": [
+    {
+      "area": "class",
+      "words": [
+        "수업",
+        "수행평가",
+        "평가",
+        "시험",
+        "교과",
+        "세특",
+        "형성평가"
+      ]
+    },
+    {
+      "area": "homeroom",
+      "words": [
+        "담임",
+        "학급",
+        "출결",
+        "학부모",
+        "상담",
+        "가정통신문"
+      ]
+    },
+    {
+      "area": "duty",
+      "words": [
+        "공문",
+        "기안",
+        "결재",
+        "협의회",
+        "회의",
+        "부서",
+        "업무",
+        "에듀파인",
+        "나이스",
+        "NEIS"
+      ]
+    },
+    {
+      "area": "growth",
+      "words": [
+        "연수",
+        "직무연수",
+        "연구회",
+        "세미나",
+        "독서",
+        "워크숍"
+      ]
+    },
+    {
+      "area": "external",
+      "words": [
+        "강의 요청",
+        "특강",
+        "자문",
+        "위촉",
+        "심사"
+      ]
+    }
+  ],
+  "calendarDefault": "personal",
+  "default": "duty",
+  "needsReply": {
+    "keywords": [
+      "회신",
+      "답변",
+      "답장",
+      "제출",
+      "확인 부탁",
+      "확인 바랍",
+      "요청",
+      "의견",
+      "참석 여부",
+      "신청"
+    ],
+    "ignoreSenders": [
+      "noreply",
+      "no-reply",
+      "donotreply",
+      "notification",
+      "newsletter",
+      "mailer-daemon"
+    ],
+    "ignoreLabels": [
+      "CATEGORY_PROMOTIONS",
+      "CATEGORY_SOCIAL",
+      "CATEGORY_UPDATES",
+      "CATEGORY_FORUMS"
+    ]
+  },
+  "sensitive": {
+    "_설명": "이 낱말이 있으면 '민감' 표시 → AI에게 보내지 않고, AI 답장 초안도 만들지 않습니다.",
+    "keywords": [
+      "생활기록부",
+      "성적",
+      "학교폭력",
+      "학폭",
+      "징계",
+      "민원",
+      "상담 내용",
+      "주민등록",
+      "진단서",
+      "병명"
+    ]
+  }
+}
