@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import type { UsageSummary } from "@/lib/llm/budget";
 import type { LlmUsage, Tier } from "@/lib/types";
 import IntegrationsCard from "./IntegrationsCard";
+import SamplesCard from "./SamplesCard";
 import WorkspaceCard from "./WorkspaceCard";
 import styles from "./settings.module.css";
 
@@ -49,6 +50,7 @@ export default function SettingsClient() {
 
   return (
     <div className={styles.page}>
+      <SamplesCard />
       <WorkspaceCard />
       <div className={styles.two}>
         <section className="card">
